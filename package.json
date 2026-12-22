@@ -1,0 +1,21 @@
+{
+  "name": "my-desk",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "What my TRMNL shows, written in React with Still",
+  "scripts": {
+    "dev": "still dev --rerender 60",
+    "check": "tsc && still validate"
+  },
+  "dependencies": {
+    "@still-react/cloud": "^0.5.0",
+    "@still-react/react": "^0.5.0",
+    "react": "19.0.0"
+  },
+  "devDependencies": {
+    "@still-react/cli": "^0.5.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
